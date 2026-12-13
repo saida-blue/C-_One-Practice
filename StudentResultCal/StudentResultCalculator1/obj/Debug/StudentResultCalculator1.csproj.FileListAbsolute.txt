@@ -1,0 +1,10 @@
+C:\Users\hp\Documents\C#####\StudentResultCalculator1\StudentResultCalculator1\obj\Debug\StudentResultCalculator1.csproj.AssemblyReference.cache
+C:\Users\hp\Documents\C#####\StudentResultCalculator1\StudentResultCalculator1\obj\Debug\StudentResultCalculator1.Form1.resources
+C:\Users\hp\Documents\C#####\StudentResultCalculator1\StudentResultCalculator1\obj\Debug\StudentResultCalculator1.Properties.Resources.resources
+C:\Users\hp\Documents\C#####\StudentResultCalculator1\StudentResultCalculator1\obj\Debug\StudentResultCalculator1.csproj.GenerateResource.cache
+C:\Users\hp\Documents\C#####\StudentResultCalculator1\StudentResultCalculator1\obj\Debug\StudentResultCalculator1.csproj.CoreCompileInputs.cache
+C:\Users\hp\Documents\C#####\StudentResultCalculator1\StudentResultCalculator1\bin\Debug\StudentResultCalculator1.exe.config
+C:\Users\hp\Documents\C#####\StudentResultCalculator1\StudentResultCalculator1\bin\Debug\StudentResultCalculator1.exe
+C:\Users\hp\Documents\C#####\StudentResultCalculator1\StudentResultCalculator1\bin\Debug\StudentResultCalculator1.pdb
+C:\Users\hp\Documents\C#####\StudentResultCalculator1\StudentResultCalculator1\obj\Debug\StudentResultCalculator1.exe
+C:\Users\hp\Documents\C#####\StudentResultCalculator1\StudentResultCalculator1\obj\Debug\StudentResultCalculator1.pdb
